@@ -220,6 +220,12 @@ WalkDelay:
             recommend : no
             author : MegaByte , X-EcutiOnner , CrazyBebop
             desc : "Sets the delay between walk-click inputs, in milliseconds. The client default is 600, and lower values make movement more responsive. <b>Do not go below 10.</b> At very low values the character walks onto an NPC's cell while its message box or shop window is open (GitHub issue #39); 10 is the lowest value confirmed working. 0 is still accepted and reproduces the old separate <i>Remove Walk Delay</i> patch exactly, including that bug. This patch replaces both <i>Remove Walk Delay</i> and <i>Customize Walk Delay</i>, which were the same setting: removing the delay was simply this value set to 0."
+        
+        - FullWalkDelay:
+            title : Walk Delay (Full)
+            recommend : no
+            author : Chaos92
+            desc : "Sets both walk delays the client has. <b>Walk delay</b> (default 600ms): how often the character re-paths while the left button is held on the ground. <b>Move request delay</b> (default 350ms): the minimum time between two move requests sent to the server. Every walk goes through it, fresh clicks included, and a request that comes sooner is dropped, not queued. <b>150 for both</b> makes holding the button re-path about every 167ms. Keep the move request delay at or below the walk delay, and the walk delay at 10 or more (GitHub issue #39). A value left at its default leaves that delay stock."
 
 ResButtonVis:
     title : RESURRECT BUTTON VISIBILITY

@@ -290,3 +290,6 @@ inputs:
     
     $walkDelay:
         type: D_Uint16
+    
+    $walkDelay2:
+        type: D_Uint16
